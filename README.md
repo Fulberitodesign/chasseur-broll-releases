@@ -36,12 +36,17 @@ Ouvre **Réglages** et colle tes clés. Aucune ne demande de carte bancaire.
 |---|---|---|
 | **Google Gemini** | écrire les idées de B-roll | [aistudio.google.com/apikey](https://aistudio.google.com/apikey) |
 | **Pollinations** | générer les images (sans filigrane, plus rapide) | [enter.pollinations.ai](https://enter.pollinations.ai) |
-| **Agnes AI** | animer les images en vidéo, garder les mêmes personnages, reproduire une image | [agnes-ai.com](https://agnes-ai.com) |
+| **Agnes AI** | garder les mêmes personnages, reproduire une image, et animation de secours | [agnes-ai.com](https://agnes-ai.com) |
 
-Dans **Moteur d'images**, garde **Gratuit (Pollinations)**. Dans **Animation vidéo**, garde **Agnes AI**.
+Dans **Moteur d'images**, garde **Gratuit (Pollinations)**. Dans **Animation vidéo**, garde
+**Rapide (Hugging Face)** : gratuit, sans clé, environ 1 minute par vidéo.
 
+- Hugging Face limite le nombre de vidéos gratuites par jour. Si la limite est atteinte, l'appli passe
+  toute seule à Agnes AI. Pour en avoir davantage, tu peux coller une clé Hugging Face gratuite
+  (facultative) créée sur [huggingface.co/settings/tokens](https://huggingface.co/settings/tokens).
 - Les options Google payantes (Nano Banana) ne sont pas nécessaires : laisse-les de côté.
 - La file gratuite d'Agnes est parfois lente : une animation peut prendre plusieurs minutes.
+- Si la clé Pollinations n'a plus de crédits, l'appli continue sans clé (petit filigrane possible).
 - **Wan2GP** (animation sur ton PC) est expérimental : il demande une carte graphique NVIDIA et
   l'installation de [Wan2GP](https://github.com/deepbeepmeep/Wan2GP). Réservé aux curieux.
 
