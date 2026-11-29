@@ -3,7 +3,7 @@
 Logiciel pour monteurs vidéo : tu colles un script, une phrase ou un mot, et Chasseur de B-roll
 te propose des B-roll à insérer dans ta vidéo :
 
-- **Mise en scène** : une scène imaginée pour chaque passage, l'image générée dans ton style, puis animée en vidéo.
+- **Mise en scène** : une scène imaginée pour chaque passage, et son image générée gratuitement dans ton style (à animer ensuite au montage).
 - **Vidéo** : des plans filmés à chercher sur Pexels, Pixabay, Mixkit ou Storyblocks, avec les recherches prêtes.
 - **Photo** : des photos à animer au montage, à chercher sur Unsplash, Pexels, Pixabay ou Freepik.
 
@@ -36,21 +36,17 @@ Ouvre **Réglages** et colle tes clés. Aucune ne demande de carte bancaire.
 |---|---|---|
 | **Google Gemini** | écrire les idées de B-roll | [aistudio.google.com/apikey](https://aistudio.google.com/apikey) |
 | **Pollinations** | générer les images (sans filigrane, plus rapide) | [enter.pollinations.ai](https://enter.pollinations.ai) |
-| **Agnes AI** | garder les mêmes personnages, reproduire une image, et animation de secours | [agnes-ai.com](https://agnes-ai.com) |
+| **Agnes AI** | garder les mêmes personnages, reproduire une image | [agnes-ai.com](https://agnes-ai.com) |
 
-Dans **Moteur d'images**, garde **Gratuit (Pollinations)**. Dans **Animation vidéo**, garde
-**Rapide (Hugging Face)** : gratuit, sans clé, environ 1 minute par vidéo.
+Seule la clé **Google Gemini** est indispensable. Sans clé Pollinations, les images se génèrent quand même
+(environ une toutes les 15 secondes, avec parfois un petit filigrane).
 
-- Hugging Face limite le nombre de vidéos gratuites par jour. Si la limite est atteinte, l'appli passe
-  toute seule à Agnes AI. Pour en avoir davantage, tu peux coller une clé Hugging Face gratuite
-  (facultative) créée sur [huggingface.co/settings/tokens](https://huggingface.co/settings/tokens).
-- Les options Google payantes (Nano Banana) ne sont pas nécessaires : laisse-les de côté.
-- La file gratuite d'Agnes est parfois lente : une animation peut prendre plusieurs minutes.
+- Depuis la version 1.6, l'outil génère uniquement des **images** : plus d'animation vidéo intégrée.
+  Anime-les ensuite dans ton logiciel de montage.
 - Si la clé Pollinations n'a plus de crédits, l'appli continue sans clé (petit filigrane possible).
-- **Wan2GP** (animation sur ton PC) est expérimental : il demande une carte graphique NVIDIA et
-  l'installation de [Wan2GP](https://github.com/deepbeepmeep/Wan2GP). Réservé aux curieux.
+- La file gratuite d'Agnes est parfois lente : une image de personnage peut prendre quelques minutes.
 
 ## Où sont mes fichiers ?
 
-- Images et vidéos générées : `Documents\Chasseur de B-roll\`, un dossier par projet.
+- Images générées : `Documents\Chasseur de B-roll\`, un dossier par projet.
 - Tes clés restent sur ton ordinateur. Elles ne sont envoyées qu'au service concerné.
